@@ -1,0 +1,14 @@
+{
+  "validUser": {
+    "username": "shwetajt17@gmail.com",
+    "password": "shwetajt"
+  },
+  "invalidUser": {
+    "username": "wrong@scora.com",
+    "password": "wrongpassword"
+  },
+  "adminUser": {
+    "username": "admin@scora.com",
+    "password": "Admin@123"
+  }
+}

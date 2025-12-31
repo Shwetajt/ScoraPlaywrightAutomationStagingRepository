@@ -1,0 +1,33 @@
+{
+  "name": "scora",
+  "version": "1.0.0",
+  "description": "Playwright Page Object Model Framework",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.test.js",
+    "test:login:headed": "playwright test tests/login.test.js --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:chrome": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "report": "playwright show-report",
+    "report:open": "playwright show-report --host 127.0.0.1 --port 9323",
+    "trace": "playwright show-trace",
+    "codegen": "playwright codegen"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "pom"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.6.1"
+  }
+}
